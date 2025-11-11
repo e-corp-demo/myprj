@@ -1,1 +1,1 @@
-# myprj
+sample project

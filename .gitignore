@@ -1,3 +1,7 @@
+# Sonar
+.scannerwork
+sonar-scan.sh
+
 # Logs
 logs
 *.log
